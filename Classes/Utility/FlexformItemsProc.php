@@ -34,7 +34,7 @@ class FlexformItemsProc {
 	public function processSlidesItemArray(&$params, $pObj) {
 		$items = $params['items'];
         $slideTypeUid = $params['row']['settings.slideType'][0];
-		if($slideTypeUid && is_array($items) && count($items) > 0) {
+		if($slideTypeUid && is_array($items) && count($items ?? []) > 0) {
 			// get all item UIDs
 			$itemUids = array();
 			foreach($items as $item) {
